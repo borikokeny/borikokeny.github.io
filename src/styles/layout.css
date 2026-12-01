@@ -84,8 +84,8 @@ header {
 
 .home-hero {
   padding: clamp(24px, 4vw, 48px);
-  border: 1px solid #dedede;
-  border-radius: 20px;
+  /* border: 1px solid #dedede;
+  border-radius: 20px; */
   background: #ffffff;
 }
 
@@ -163,9 +163,9 @@ header {
 
 .home-focus {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
   gap: 36px;
-  margin-top: 40px;
+  /* margin-top: 40px; */
 }
 
 .home-focus-item {
