@@ -10,7 +10,7 @@ import "./styles/physical-products.css";
 import "./styles/fun-fashion-factory.css";
 import "./styles/projects.css";
 import "./styles/media.css";
-import "./styles/international-sourcing.css";
+import "./styles/sourcing.css";
 
 
 import App from "./App";

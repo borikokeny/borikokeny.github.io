@@ -54,7 +54,7 @@ export default function Header() {
                 className="nav-link mx-3"
                 onClick={closeNavbar}
               >
-                Physical Products
+                Physical & Business Products
               </NavLink>
             </li>
 
