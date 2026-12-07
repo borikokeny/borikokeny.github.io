@@ -10,7 +10,7 @@ const featuredProjects = [
   {
     number: "01",
     category: "PRODUCT DEVELOPMENT · INTERNATIONAL PRODUCTION",
-    title: "Fun Fashion Factory",
+    title: "Fun Fashion Factory - Jewellery DIY Kits",
     description:
       "An international DIY jewellery concept with 48 designs across four product categories. From product range development and kit composition to sampling, production follow-up and sales planning.",
     image: displayImage,
@@ -21,7 +21,7 @@ const featuredProjects = [
   {
     number: "02",
     category: "RETAIL CONCEPT · JEWELLERY DESIGN",
-    title: "City Queen",
+    title: "City Queen - Earrings & Accessories",
     description:
       "An original jewellery and accessories retail concept that grew into two stores in Budapest. I worked across brand development, product design, sourcing, packaging and the in-store experience.",
     image: cityQueenImage,
@@ -34,7 +34,7 @@ const featuredProjects = [
 const additionalProjects = [
   {
     category: "COMMUNITY · MATERIAL DEVELOPMENT",
-    title: "Érintettek Lánca",
+    title: "Beads of courage",
     description:
       "A thoughtful bead assortment and material concept for a children's oncology support programme, developed in collaboration with my father.",
     image: erintettekImage,
@@ -43,7 +43,7 @@ const additionalProjects = [
   },
   {
     category: "CREATIVE CONCEPT · WORKSHOP COORDINATION",
-    title: "Fűződe",
+    title: "Jewellery-making workshops",
     description:
       "A creative workshop initiative bringing together jewellery-making, specialist craft techniques and jewellery photography.",
     image: fuzodeImage,
