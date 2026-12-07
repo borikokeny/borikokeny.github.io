@@ -1,4 +1,370 @@
+
+/* ========================================
+   PROJECTS OVERVIEW PAGE
+======================================== */
+
+.projects-page {
+  background: #fff;
+  color: #171717;
+}
+
+.projects-container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* Hero */
+
+.projects-hero {
+  padding: 115px 0 105px;
+}
+
+.projects-eyebrow {
+  color: #c52b78;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  margin-bottom: 22px;
+}
+
+.projects-title {
+  font-size: clamp(3rem, 7vw, 5.8rem);
+  line-height: 1.06;
+  letter-spacing: -0.055em;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.projects-title span {
+  color: #c52b78;
+}
+
+.projects-intro {
+  max-width: 610px;
+  color: #777;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+/* Section headings */
+
+.projects-selected {
+  padding: 70px 0 110px;
+  background: #faf9f9;
+}
+
+.projects-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 55px;
+}
+
+.projects-section-heading h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+
+.projects-section-heading > p {
+  max-width: 390px;
+  color: #777;
+  line-height: 1.7;
+  margin: 0 0 4px;
+}
+
+/* ========================================
+   PROJECT GRID
+======================================== */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 320px), 1fr)
+  );
+  gap: 2rem;
+}
+
+.project-tile {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #eee;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.project-tile:hover {
+  color: inherit;
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.09);
+}
+
+.project-info {
+  padding: 1.4rem 1.5rem 1.6rem;
+}
+
+.project-info h5 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.project-info p {
+  color: #777;
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.project-info span {
+  font-weight: 600;
+  color: #c52b78;
+}
+
+.image-wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   COLLABORATIVE PROJECTS
+======================================== */
+
+.projects-collaborative {
+  padding: 110px 0 120px;
+}
+
+.collaborative-list {
+  border-top: 1px solid #e8e5e6;
+}
+
+.collaborative-card {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 30px;
+  padding: 42px 0;
+  border-bottom: 1px solid #e8e5e6;
+}
+
+.collaborative-number {
+  color: #c52b78;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding-top: 5px;
+}
+
+.collaborative-content {
+  max-width: 760px;
+}
+
+.collaborative-type {
+  color: #999;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  margin-bottom: 12px;
+}
+
+.collaborative-card h3 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 15px;
+}
+
+.collaborative-description {
+  max-width: 700px;
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.collaborative-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.collaborative-tags span {
+  padding: 7px 12px;
+  border: 1px solid #e9e5e7;
+  border-radius: 2px;
+  color: #666;
+  font-size: 0.75rem;
+}
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+.projects-contact {
+  padding: 100px 0;
+  background: #faf9f9;
+  text-align: center;
+}
+
+.projects-contact h2 {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  margin-bottom: 22px;
+}
+
+.projects-contact > .projects-container > p:not(.projects-eyebrow) {
+  max-width: 480px;
+  margin: 0 auto;
+  color: #777;
+  line-height: 1.8;
+}
+
+.projects-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding-bottom: 7px;
+  color: #c52b78;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid #c52b78;
+  transition: gap 0.2s ease;
+}
+
+.projects-contact-link:hover {
+  color: #171717;
+  gap: 18px;
+}
+
+/* ========================================
+   EXISTING PROJECT DETAIL STYLES
+======================================== */
+
 .project-section {
+  padding: 6rem 0;
+}
+
+.project-section > .row {
+  flex: 1;
+}
+
+.wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+.project-content {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.project-content h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.project-content h5 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.project-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.project-content li {
+  font-size: 1rem;
+}
+
+.tech-badge {
+  font-size: 0.65rem;
+}
+
+.bidify {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.holidaze {
+  padding-top: 5rem;
+}
+
+.project-navigation {
+  font-weight: 500;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.project-navigation a {
+  transition: opacity 0.2s ease;
+}
+
+.project-navigation a:hover {
+  opacity: 0.6;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+  .projects-container {
+    width: calc(100% - 36px);
+  }
+
+  .projects-hero {
+    padding: 85px 0 75px;
+  }
+
+  .projects-selected,
+  .projects-collaborative {
+    padding: 75px 0;
+  }
+
+  .projects-section-heading {
+    display: block;
+    margin-bottom: 38px;
+  }
+
+  .projects-section-heading > p {
+    margin-top: 18px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .collaborative-card {
+    grid-template-columns: 38px 1fr;
+    gap: 15px;
+    padding: 32px 0;
+  }
+
+  .collaborative-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .projects-contact {
+    padding: 80px 0;
+  }
+}
+
+
+/* .project-section {
   padding: 6rem 0;
 }
 
@@ -108,4 +474,4 @@
 
 .project-navigation a:hover {
   opacity: 0.6;
-}
+} */
