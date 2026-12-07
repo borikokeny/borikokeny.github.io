@@ -1,0 +1,151 @@
+.contact-page {
+  min-height: 85vh;
+  background: #fff;
+  color: #171717;
+  display: flex;
+  align-items: center;
+}
+
+.contact-hero {
+  width: 100%;
+  padding: 110px 24px;
+}
+
+.contact-container {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-eyebrow {
+  color: #c52b78;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  margin-bottom: 28px;
+}
+
+.contact-title {
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  margin-bottom: 28px;
+}
+
+.contact-title span {
+  color: #c52b78;
+}
+
+.contact-intro {
+  max-width: 570px;
+  margin: 0 auto;
+  color: #777;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.contact-email-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 38px;
+  padding: 16px 30px;
+  background: #c52b78;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid #c52b78;
+  border-radius: 3px;
+  transition: all 0.25s ease;
+}
+
+.contact-email-button svg {
+  font-size: 1.35rem;
+}
+
+.contact-email-button:hover {
+  background: #fff;
+  color: #c52b78;
+  transform: translateY(-2px);
+}
+
+.contact-divider {
+  width: 55px;
+  height: 1px;
+  background: #dedede;
+  margin: 75px auto 45px;
+}
+
+.contact-location {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 42px;
+}
+
+.contact-location svg {
+  font-size: 1.35rem;
+  color: #c52b78;
+}
+
+.contact-social-heading {
+  color: #999;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  margin-bottom: 22px;
+}
+
+.contact-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.contact-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.contact-socials a svg {
+  font-size: 1.65rem;
+}
+
+.contact-socials a:hover {
+  color: #c52b78;
+}
+
+@media (max-width: 600px) {
+  .contact-hero {
+    padding: 85px 22px;
+  }
+
+  .contact-title {
+    font-size: clamp(2.7rem, 12vw, 4rem);
+  }
+
+  .contact-intro {
+    font-size: 1rem;
+  }
+
+  .contact-divider {
+    margin: 60px auto 35px;
+  }
+
+  .contact-socials {
+    gap: 22px;
+  }
+}
