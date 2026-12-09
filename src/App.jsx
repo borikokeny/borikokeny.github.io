@@ -16,6 +16,8 @@ import BidifyPage from "./pages/project-pages/BidifyPage";
 import HolidazePage from "./pages/project-pages/HolidazePage";
 import JimsPage from "./pages/project-pages/JimsPage";
 import InternationalSourcing from "./pages/Sourcing";
+import YiwuSourcingPage from "./pages/sourcing-pages/Yiwu";
+import FactoryStockSelectionPage from "./pages/sourcing-pages/Factory";
 
 export default function App() {
   return (
@@ -36,9 +38,16 @@ export default function App() {
         <Route path="/projects" element={<Projects />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
-        <Route
-          path="/international-sourcing"
+        <Route path="/international-sourcing"
           element={<InternationalSourcing />}
+        />
+        <Route
+          path="/sourcing/yiwu-seasonal-sourcing"
+          element={<YiwuSourcingPage />}
+        />
+        <Route
+          path="/sourcing/factory-stock-selection"
+          element={<FactoryStockSelectionPage />}
         />
 
         <Route path="/projects/bidify" element={<BidifyPage />} />
