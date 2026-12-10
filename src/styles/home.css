@@ -462,3 +462,353 @@
   }
 
 }
+
+
+/* ========================================
+   HOME - PERSONAL INTRODUCTION
+======================================== */
+
+.home-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(250px, 0.8fr);
+  gap: 75px;
+  align-items: start;
+}
+
+.home-intro-main {
+  max-width: 760px;
+}
+
+.home-intro-main .home-description {
+  margin-bottom: 17px;
+}
+
+.home-intro-sidebar {
+  padding: 30px;
+  background: #faf9f9;
+  border: 1px solid #eee9ec;
+  margin-top: 45px;
+}
+
+.home-intro-sidebar h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 18px 0 12px;
+}
+
+.home-intro-sidebar > p {
+  color: #777;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.sidebar-roles {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+  border-top: 1px solid #e5e0e2;
+}
+
+.sidebar-roles span {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e0e2;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.sidebar-location {
+  margin-top: 25px;
+}
+
+.sidebar-location p {
+  margin: 8px 0 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   THREE PROFESSIONAL AREAS
+======================================== */
+
+.home-background-areas {
+  padding: 100px 0;
+  background: #faf9f9;
+}
+
+.home-section-heading {
+  max-width: 700px;
+  margin-bottom: 50px;
+}
+
+.home-section-heading h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  margin-bottom: 20px;
+}
+
+.home-section-heading > p {
+  color: #777;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.home-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.home-area-card {
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #eee9ec;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.home-area-number {
+  color: #c52b78;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.home-area-card h3 {
+  margin: 22px 0 15px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.home-area-card p {
+  color: #777;
+  line-height: 1.75;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.home-area-card a,
+.home-case-links a {
+  color: #c52b78;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: auto;
+  transition: color 0.2s ease;
+}
+
+.home-area-card a:hover,
+.home-case-links a:hover {
+  color: #171717;
+}
+
+.home-area-card a span,
+.home-case-links a span {
+  margin-left: 5px;
+}
+
+.home-areas-caption {
+  max-width: 700px;
+  margin: 45px 0 0;
+  color: #555;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* ========================================
+   PROFESSIONAL STORY
+======================================== */
+
+.home-story {
+  padding: 110px 0;
+}
+
+.home-story-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 90px;
+}
+
+.home-story-heading h2 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.home-story-content p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.85;
+  margin-bottom: 20px;
+}
+
+.background-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #c52b78;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.background-link:hover {
+  color: #171717;
+}
+
+/* ========================================
+   CASE STUDIES
+======================================== */
+
+.home-case-studies {
+  padding: 100px 0;
+  background: #faf9f9;
+}
+
+.home-case-studies h2 {
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  margin: 15px 0 25px;
+}
+
+.home-case-studies > .container > p {
+  max-width: 760px;
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.home-case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.home-case-links a {
+  margin-top: 0;
+}
+
+/* ========================================
+   CONTACT
+======================================== */
+
+.home-contact {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.home-contact h2 {
+  max-width: 750px;
+  margin: 20px auto;
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+
+.home-contact > .container > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #777;
+  line-height: 1.8;
+}
+
+.contact-availability {
+  margin: 25px 0;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 850px) {
+  .home-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .home-intro-sidebar {
+    margin-top: 0;
+  }
+
+  .home-areas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-story-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-background-areas,
+  .home-story,
+  .home-case-studies,
+  .home-contact {
+    padding: 75px 0;
+  }
+
+  .home-area-card {
+    padding: 25px;
+  }
+
+  .home-case-links {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .home-intro-sidebar {
+    padding: 24px;
+  }
+}
+
+
+.home-area-card {
+  padding: 0 0 28px;
+  background: #fff;
+  border: 1px solid #eee9ec;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.home-area-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #fff;
+  margin-bottom: 25px;
+}
+
+.home-area-card > .home-area-number,
+.home-area-card > .section-label,
+.home-area-card > h3,
+.home-area-card > p,
+.home-area-card > a {
+  margin-left: 25px;
+  margin-right: 25px;
+}
+
+.home-area-card > h3 {
+  margin-top: 18px;
+}
+
+.home-area-card > p {
+  flex-grow: 1;
+}
+
+.home-area-card > a {
+  margin-top: auto;
+}
