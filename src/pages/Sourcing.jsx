@@ -4,6 +4,7 @@ import hongKongShowroom from "../images/hong-kong-partner-showroom.png";
 import "../styles/sourcing.css";
 import yiwuMarket from "../images/yiwu-market.webp";
 import beads from "../images/beads.jpg";
+import HKShow from "../images/article_page_184726890.webp";
 import componentShop from "../images/component-shop.webp";
 import chinaMarket from "../images/china-market.webp";
 import mineralDisplay from "../images/mineral-display.jpg";
@@ -120,6 +121,8 @@ export default function InternationalSourcing() {
   return (
     <main className="sourcing-page">
       {/* HERO */}
+
+      {/* HERO */}
       <section className="sourcing-hero">
         <div className="sourcing-hero-copy">
           <p className="sourcing-eyebrow">
@@ -134,22 +137,47 @@ export default function InternationalSourcing() {
           <h2>
             Connecting materials, suppliers and product ideas across markets.
           </h2>
+
           <div className="sourcing-story-content">
             <p className="sourcing-lead">
-              My experience spans international purchasing, global supplier
-              relationships, material selection and production preparation.
+              For almost 20 years, I was closely involved in sourcing and
+              purchasing for a Budapest-based wholesale and retail business
+              specialising in gemstones, jewellery components and creative
+              materials. My work went far beyond keeping our shops and wholesale
+              operation stocked. I also sourced the specific materials and
+              components needed to develop and produce our own products, which
+              we sold both through our retail channels and to our network of
+              wholesale partners.
             </p>
+
             <p className="sourcing-lead">
-              I have sourced products and materials across international
-              markets, worked directly with suppliers and manufacturing
-              partners, attended international trade fairs and participated in
-              product selection and purchasing decisions.
+              My purchasing responsibilities covered a wide range of products:
+              from raw materials and components for our own collections to
+              finished jewellery, accessories and decorative items for our chain
+              of jewellery and accessories stores. I worked with suppliers from
+              all corners of the world, always looking for interesting
+              materials, reliable partners and new product opportunities.
             </p>
+
             <p className="sourcing-lead">
-              My approach combines commercial awareness with material knowledge
-              and product design understanding — connecting what is technically
-              and creatively possible with what makes sense to source, develop
-              and bring to market.
+              I travelled extensively to international trade fairs and visited
+              factories, workshops, warehouses and showrooms. I negotiated
+              prices, discussed shipping options and delivery terms, checked
+              product quality, coordinated orders and followed up on production
+              and repeat purchases. Building long-term supplier relationships
+              and finding the right products at the right price were essential
+              parts of my work.
+            </p>
+
+            <p className="sourcing-lead">
+              Alongside sourcing, I maintained an overview of stock levels,
+              purchasing budgets and pricing. This gave me a broader
+              understanding of how purchasing decisions affected inventory,
+              product costs, margins and the day-to-day running of the business.
+            </p>
+
+            <p className="sourcing-lead">
+              It was hands-on, international work that combined curiosity, product knowledge, commercial thinking, relationship-building and practical problem-solving. Over the years, I learned to connect the right materials, suppliers and products with the real needs of a growing business.
             </p>
           </div>
 
@@ -157,23 +185,24 @@ export default function InternationalSourcing() {
             <span>Supplier relationships</span>
             <span>Material knowledge</span>
             <span>Purchasing</span>
-            <span>Production preparation</span>
+            <span>Production follow-up</span>
           </div>
         </div>
 
         <figure className="sourcing-hero-image">
           <img
             src={qingdaoVisit}
-            alt="Production-related business visit in Qingdao, China"
+            alt="A visit to our manufacturing partner in Qingdao, China"
           />
           <figcaption>
-            Qingdao, China · Visit to a manufacturing partner
+            Qingdao, China · Visiting our manufacturing partner with my father
+            and business partner
           </figcaption>
         </figure>
       </section>
 
       {/* GLOBAL EXPERIENCE */}
-      <section className="sourcing-section sourcing-markets">
+      {/* <section className="sourcing-section sourcing-markets">
         <div className="sourcing-section-heading">
           <p className="sourcing-eyebrow">01 · INTERNATIONAL EXPERIENCE</p>
           <h2>Working across markets and supplier networks.</h2>
@@ -208,43 +237,104 @@ export default function InternationalSourcing() {
         <div className="sourcing-image-grid sourcing-asia-gallery">
           <figure>
             <img
-              src={beads}
+              src={componentShop}
               alt="Market corridor with jewellery and craft suppliers in Yiwu, China"
             />
-            <figcaption>Yiwu, China · Bead booth</figcaption>
+            <figcaption>Yiwu component wholesale outlet</figcaption>
           </figure>
 
           <figure>
             <img
-              src={componentShop}
+              src={HKShow}
               alt="Jewellery components and accessories in a supplier shop"
             />
             <figcaption>
-              China · Jewellery components and accessories
+              Hong Kong Jewellery & Gem Fair 
             </figcaption>
           </figure>
 
           <figure>
             <img
-              src={chinaMarket}
+              src={munichShow}
               alt="Wholesale market with craft and jewellery suppliers in China"
             />
-            <figcaption>China · Supplier and wholesale market</figcaption>
+            <figcaption>Mineral and gemstone exhibition at Munich Mineral Show</figcaption>
           </figure>
         </div>
-        <p className="sourcing-market-note">
-          Additional product sourcing origins included Brazil, South Africa and
-          Pakistan. These refer to product origins, not necessarily personal
-          visits.
-        </p>
-        <figure className="sourcing-munich-image">
-          <img
-            src={munichShow}
-            alt="Mineral and gemstone exhibition at Munich Mineral Show"
-          />
-          <figcaption>Munich, Germany · Munich Mineral Show</figcaption>
-        </figure>
-      </section>
+        
+    
+      </section> */}
+
+<section className="sourcing-section sourcing-markets">
+  <div className="sourcing-section-heading">
+    <p className="sourcing-eyebrow">
+      01 · INTERNATIONAL EXPERIENCE
+    </p>
+
+    <h2>Exploring markets and building supplier relationships.</h2>
+
+    <p>
+      I built relationships with suppliers across different countries
+      and markets, combining in-person visits with ongoing international
+      communication. I attended trade fairs, visited factories,
+      workshops, warehouses and showrooms, and explored new products
+      and materials firsthand. I discussed product specifications,
+      compared suppliers, negotiated commercial terms and followed
+      up on orders and deliveries. These experiences helped me build
+      a broad international supplier network and develop a practical
+      understanding of different markets and sourcing opportunities.
+    </p>
+  </div>
+
+  <div className="sourcing-market-grid">
+    {markets.map((market, index) => (
+      <article className="sourcing-market" key={market.region}>
+        <span className="sourcing-number">0{index + 1}</span>
+        <h3>{market.region}</h3>
+
+        <ul>
+          {market.places.map(([name, detail]) => (
+            <li key={name}>
+              <strong>{name}</strong>
+              <span>{detail}</span>
+            </li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+
+  <div className="sourcing-image-grid sourcing-asia-gallery">
+    <figure>
+      <img
+        src={componentShop}
+        alt="Jewellery components at a wholesale outlet in Yiwu, China"
+      />
+      <figcaption>Yiwu, China · Jewellery component wholesale outlet</figcaption>
+    </figure>
+
+    <figure>
+      <img
+        src={HKShow}
+        alt="Hong Kong Jewellery and Gem Fair"
+      />
+      <figcaption>
+        Hong Kong · Jewellery & Gem Fair
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img
+        src={munichShow}
+        alt="Mineral and gemstone exhibition at the Munich Mineral Show"
+      />
+      <figcaption>
+        Munich, Germany · Munich Mineral Show
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
 
       {/* MATERIALS */}
       <section className="sourcing-materials">
@@ -292,136 +382,121 @@ export default function InternationalSourcing() {
 
       {/* SOURCING PROCESS */}
 
-<section className="sourcing-section sourcing-process-section">
-
-  <div className="sourcing-section-heading">
-    <p className="sourcing-eyebrow">03 · THE SOURCING PROCESS</p>
-    <h2>From first contact to incoming goods.</h2>
-    <p>
-      Reliable purchasing depends on clear communication, accurate order
-      information and consistent follow-up. I consider delivery schedules,
-      quantities, agreed specifications and product quality important
-      throughout the process. When discrepancies arise, early
-      communication and practical problem-solving are essential to finding
-      the right solution.
-    </p>
-  </div>
-
-  <div className="sourcing-process">
-    {sourcingSteps.map((step) => (
-      <article className="sourcing-process-step" key={step.number}>
-        <span className="sourcing-number">{step.number}</span>
-        <h3>{step.title}</h3>
-        <p>{step.text}</p>
-      </article>
-    ))}
-  </div>
-
-  {/* COMMERCIAL PERSPECTIVE */}
-
-  <div className="sourcing-commercial">
-
-    <div className="sourcing-commercial-heading">
-      <p className="sourcing-eyebrow">COMMERCIAL PERSPECTIVE</p>
-      <h3>Product opportunities meet business realities.</h3>
-      <p>
-        Product sourcing requires balancing creative possibilities
-        with commercial considerations. I participated in product
-        selection and sourcing recommendations, both independently
-        and in collaboration with the business owner, depending on
-        the product category.
-      </p>
-    </div>
-
-    <div className="sourcing-commercial-layout">
-
-      <figure className="sourcing-commercial-image">
-        <img
-          src={hongKongShowroom}
-          alt="Product displays at a Hong Kong business partner's showroom"
-        />
-        <figcaption>
-          Hong Kong · Business partner's showroom
-        </figcaption>
-      </figure>
-
-      <div className="sourcing-commercial-content">
-
-        <div className="sourcing-commercial-subheading">
-          <span className="sourcing-number">01</span>
-          <h4>What informs a purchasing decision?</h4>
+      <section className="sourcing-section sourcing-process-section">
+        <div className="sourcing-section-heading">
+          <p className="sourcing-eyebrow">03 · THE SOURCING PROCESS</p>
+          <h2>From first contact to incoming goods.</h2>
+          <p>
+            Reliable purchasing depends on clear communication, accurate order
+            information and consistent follow-up. I consider delivery schedules,
+            quantities, agreed specifications and product quality important
+            throughout the process. When discrepancies arise, early
+            communication and practical problem-solving are essential to finding
+            the right solution.
+          </p>
         </div>
 
-        <div className="sourcing-commercial-grid">
-
-          <article>
-            <span>01</span>
-            <h4>Cost & budget</h4>
-            <p>
-              Unit prices, overall purchasing costs and available
-              budgets.
-            </p>
-          </article>
-
-          <article>
-            <span>02</span>
-            <h4>Order quantities</h4>
-            <p>
-              Minimum order quantities (MOQ) and purchasing
-              priorities.
-            </p>
-          </article>
-
-          <article>
-            <span>03</span>
-            <h4>Quality & suitability</h4>
-            <p>
-              Material quality, product consistency and suitability
-              for the intended product range.
-            </p>
-          </article>
-
-          <article>
-            <span>04</span>
-            <h4>Supplier capabilities</h4>
-            <p>
-              Supplier capacity, product availability and
-              manufacturing possibilities.
-            </p>
-          </article>
-
-          <article>
-            <span>05</span>
-            <h4>Delivery & logistics</h4>
-            <p>
-              Shipping, lead times and delivery considerations.
-            </p>
-          </article>
-
-          <article>
-            <span>06</span>
-            <h4>Market potential</h4>
-            <p>
-              Potential retail value and suitability within
-              the overall product range.
-            </p>
-          </article>
-
+        <div className="sourcing-process">
+          {sourcingSteps.map((step) => (
+            <article className="sourcing-process-step" key={step.number}>
+              <span className="sourcing-number">{step.number}</span>
+              <h3>{step.title}</h3>
+              <p>{step.text}</p>
+            </article>
+          ))}
         </div>
-      </div>
-    </div>
 
-    <div className="sourcing-commercial-conclusion">
-      <span>THE OBJECTIVE</span>
-      <p>
-        Identifying products that offer the right balance between
-        quality, cost, availability and commercial potential.
-      </p>
-    </div>
+        {/* COMMERCIAL PERSPECTIVE */}
 
-  </div>
+        <div className="sourcing-commercial">
+          <div className="sourcing-commercial-heading">
+            <p className="sourcing-eyebrow">COMMERCIAL PERSPECTIVE</p>
+            <h3>Product opportunities meet business realities.</h3>
+            <p>
+              Product sourcing requires balancing creative possibilities with
+              commercial considerations. I participated in product selection and
+              sourcing recommendations, both independently and in collaboration
+              with the business owner, depending on the product category.
+            </p>
+          </div>
 
-</section>
+          <div className="sourcing-commercial-layout">
+            <figure className="sourcing-commercial-image">
+              <img
+                src={hongKongShowroom}
+                alt="Product displays at a Hong Kong business partner's showroom"
+              />
+              <figcaption>Hong Kong · Business partner's showroom</figcaption>
+            </figure>
+
+            <div className="sourcing-commercial-content">
+              <div className="sourcing-commercial-subheading">
+                <span className="sourcing-number">01</span>
+                <h4>What informs a purchasing decision?</h4>
+              </div>
+
+              <div className="sourcing-commercial-grid">
+                <article>
+                  <span>01</span>
+                  <h4>Cost & budget</h4>
+                  <p>
+                    Unit prices, overall purchasing costs and available budgets.
+                  </p>
+                </article>
+
+                <article>
+                  <span>02</span>
+                  <h4>Order quantities</h4>
+                  <p>
+                    Minimum order quantities (MOQ) and purchasing priorities.
+                  </p>
+                </article>
+
+                <article>
+                  <span>03</span>
+                  <h4>Quality & suitability</h4>
+                  <p>
+                    Material quality, product consistency and suitability for
+                    the intended product range.
+                  </p>
+                </article>
+
+                <article>
+                  <span>04</span>
+                  <h4>Supplier capabilities</h4>
+                  <p>
+                    Supplier capacity, product availability and manufacturing
+                    possibilities.
+                  </p>
+                </article>
+
+                <article>
+                  <span>05</span>
+                  <h4>Delivery & logistics</h4>
+                  <p>Shipping, lead times and delivery considerations.</p>
+                </article>
+
+                <article>
+                  <span>06</span>
+                  <h4>Market potential</h4>
+                  <p>
+                    Potential retail value and suitability within the overall
+                    product range.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div className="sourcing-commercial-conclusion">
+            <span>THE OBJECTIVE</span>
+            <p>
+              Identifying products that offer the right balance between quality,
+              cost, availability and commercial potential.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* <section className="sourcing-section">
         <div className="sourcing-section-heading">
@@ -482,54 +557,38 @@ The objective was to identify products that offered the right balance between qu
         </div>
       </section> */}
 
- 
       {/* SELECTED SOURCING CASES */}
       <section className="sourcing-section sourcing-cases">
         <div className="sourcing-section-heading">
-          <p className="sourcing-eyebrow">
-            SELECTED SOURCING CASES
-          </p>
+          <p className="sourcing-eyebrow">SELECTED SOURCING CASES</p>
 
-          <h2>
-            Different sourcing situations. Different decisions.
-          </h2>
+          <h2>Different sourcing situations. Different decisions.</h2>
 
           <p>
-            My sourcing experience involved a variety of purchasing
-            situations, from planned seasonal buying and supplier
-            comparisons to evaluating existing factory inventory.
-            These examples illustrate how I approached product
-            selection, commercial decisions and purchasing
+            My sourcing experience involved a variety of purchasing situations,
+            from planned seasonal buying and supplier comparisons to evaluating
+            existing factory inventory. These examples illustrate how I
+            approached product selection, commercial decisions and purchasing
             opportunities in different international markets.
           </p>
         </div>
 
         <div className="sourcing-case-grid">
-
           <article className="sourcing-case-card">
             <figure className="sourcing-case-image">
-              <img
-                src={yiwuMarket}
-                alt="Yiwu wholesale market in China"
-              />
-              <figcaption>
-                Yiwu, China · International Trade City
-              </figcaption>
+              <img src={yiwuMarket} alt="Yiwu wholesale market in China" />
+              <figcaption>Yiwu, China · International Trade City</figcaption>
             </figure>
 
             <div className="sourcing-case-content">
-              <span className="sourcing-case-number">
-                CASE STUDY 01
-              </span>
+              <span className="sourcing-case-number">CASE STUDY 01</span>
 
-              <h3>
-                Yiwu – Seasonal Sourcing & Buying
-              </h3>
+              <h3>Yiwu – Seasonal Sourcing & Buying</h3>
 
               <p>
-                Three-day sourcing visits combining international
-                trend awareness, supplier evaluation, price
-                negotiation and seasonal assortment planning.
+                Three-day sourcing visits combining international trend
+                awareness, supplier evaluation, price negotiation and seasonal
+                assortment planning.
               </p>
 
               <div className="sourcing-case-tags">
@@ -550,27 +609,21 @@ The objective was to identify products that offered the right balance between qu
           <article className="sourcing-case-card">
             <figure className="sourcing-case-image">
               <img
-                src={factoryStockSelection}
+                src={beads}
                 alt="Materials selected from a factory's remaining stock in China"
               />
-              <figcaption>
-                China · Factory stock selection
-              </figcaption>
+              <figcaption>China · Factory stock selection</figcaption>
             </figure>
 
             <div className="sourcing-case-content">
-              <span className="sourcing-case-number">
-                CASE STUDY 02
-              </span>
+              <span className="sourcing-case-number">CASE STUDY 02</span>
 
-              <h3>
-                Factory Stock Selection
-              </h3>
+              <h3>Factory Stock Selection</h3>
 
               <p>
-                Reviewing existing factory inventory, identifying
-                suitable products and evaluating purchasing
-                opportunities within an available budget.
+                Reviewing existing factory inventory, identifying suitable
+                products and evaluating purchasing opportunities within an
+                available budget.
               </p>
 
               <div className="sourcing-case-tags">
@@ -587,10 +640,8 @@ The objective was to identify products that offered the right balance between qu
               </Link>
             </div>
           </article>
-
         </div>
       </section>
-
 
       {/* PRODUCTION */}
       <section className="sourcing-production">

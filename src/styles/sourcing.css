@@ -898,3 +898,14 @@
     padding: 23px 20px 25px;
   }
 }
+
+.sourcing-story-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sourcing-story-content p {
+  margin: 0;
+  line-height: 1.75;
+}
